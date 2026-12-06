@@ -1,31 +1,4 @@
 {
- "generated_at": "2026-12-06T18:07:01+01:00",
- "items": [
-  {
-   "date": "2026-12-04",
-   "start": "08:00",
-   "end": "13:00",
-   "type": "Coupure programmée",
-   "titre": "Sousse : La STEG annonce deux matinées de coupures d’électricité les 5 et 6 décembre",
-   "zones": "",
-   "ids": [],
-   "source": "Webdo",
-   "url": "https://www.webdo.tn/fr/actualite/regions/sousse-la-steg-annonce-deux-matinees-de-coupures-delectricite-les-5-et-6-decembre/408185/",
-   "via": "scraper",
-   "fetched_at": "2026-12-04T20:01:12+01:00"
-  },
-  {
-   "date": "2026-12-04",
-   "start": "00:00",
-   "end": "23:59",
-   "type": "Coupure programmée",
-   "titre": "Alerte de la STEG : des coupures d’électricité samedi et dimanche dans plusieurs quartiers de cette ville",
-   "zones": "",
-   "ids": [],
-   "source": "La Presse",
-   "url": "https://www.lapresse.tn/2026/12/04/alerte-de-la-steg-des-coupures-delectricite-samedi-et-dimanche-dans-plusieurs-quartiers-de-cette-ville/",
-   "via": "scraper",
-   "fetched_at": "2026-12-04T20:01:12+01:00"
-  }
- ]
+ "generated_at": "2026-12-07T00:18:48+01:00",
+ "items": []
 }

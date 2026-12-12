@@ -1,4 +1,18 @@
 {
- "generated_at": "2026-12-11T11:53:20+01:00",
- "items": []
+ "generated_at": "2026-12-12T04:58:40+01:00",
+ "items": [
+  {
+   "date": "2026-12-11",
+   "start": "00:00",
+   "end": "23:59",
+   "type": "Coupure programmée",
+   "titre": "Intempéries au Canada : Près de 54.000 foyers privés d’électricité dans l’ouest",
+   "zones": "",
+   "ids": [],
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/11/intemperies-au-canada-pres-de-54-000-foyers-prives-delectricite-dans-louest/",
+   "via": "scraper",
+   "fetched_at": "2026-12-12T04:58:40+01:00"
+  }
+ ]
 }

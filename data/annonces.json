@@ -1,4 +1,18 @@
 {
- "generated_at": "2026-12-23T02:19:36+01:00",
- "items": []
+ "generated_at": "2026-12-23T08:24:45+01:00",
+ "items": [
+  {
+   "date": "2026-12-23",
+   "start": "00:00",
+   "end": "23:59",
+   "type": "Délestage tournant",
+   "titre": "Électricité : Le délestage s’annonce inévitable durant les étés 2027 et 2028",
+   "zones": "",
+   "ids": [],
+   "source": "Webdo",
+   "url": "https://www.webdo.tn/fr/actualite/national/electricite-le-delestage-sannonce-inevitable-durant-les-etes-2027-et-2028/410071/",
+   "via": "scraper",
+   "fetched_at": "2026-12-23T08:24:45+01:00"
+  }
+ ]
 }

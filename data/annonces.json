@@ -1,6 +1,19 @@
 {
- "generated_at": "2026-12-25T07:46:34+01:00",
+ "generated_at": "2026-12-25T15:20:37+01:00",
  "items": [
+  {
+   "date": "2026-12-25",
+   "start": "00:00",
+   "end": "23:59",
+   "type": "Délestage tournant",
+   "titre": "STEG : Plus de 2000 plaintes après les délestages de l’été dernier",
+   "zones": "",
+   "ids": [],
+   "source": "Webdo",
+   "url": "https://www.webdo.tn/fr/actualite/national/steg-plus-de-2000-plaintes-apres-les-delestages-de-lete-dernier/410226/",
+   "via": "scraper",
+   "fetched_at": "2026-12-25T15:20:37+01:00"
+  },
   {
    "date": "2026-12-23",
    "start": "00:00",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T23:09:06+01:00",
+ "generated_at": "2026-12-28T03:08:16+01:00",
  "items": [
   {
    "date": "2026-12-26",
@@ -13,19 +13,6 @@
    "url": "https://www.tunisie-tribune.com/2026/12/26/sonede-coupure-de-leau-courante-a-ghomrassen/",
    "via": "scraper",
    "fetched_at": "2026-12-26T17:58:14+01:00"
-  },
-  {
-   "date": "2026-12-25",
-   "start": "00:00",
-   "end": "23:59",
-   "type": "Délestage tournant",
-   "titre": "STEG : Plus de 2000 plaintes après les délestages de l’été dernier",
-   "zones": "",
-   "ids": [],
-   "source": "Webdo",
-   "url": "https://www.webdo.tn/fr/actualite/national/steg-plus-de-2000-plaintes-apres-les-delestages-de-lete-dernier/410226/",
-   "via": "scraper",
-   "fetched_at": "2026-12-25T15:20:37+01:00"
   }
  ]
 }

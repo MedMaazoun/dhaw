@@ -1,18 +1,4 @@
 {
- "generated_at": "2026-12-28T21:23:38+01:00",
- "items": [
-  {
-   "date": "2026-12-26",
-   "start": "00:00",
-   "end": "23:59",
-   "type": "Délestage tournant",
-   "titre": "SONEDE : Coupure de l’eau courante à Ghomrassen",
-   "zones": "",
-   "ids": [],
-   "source": "Tunisie Tribune",
-   "url": "https://www.tunisie-tribune.com/2026/12/26/sonede-coupure-de-leau-courante-a-ghomrassen/",
-   "via": "scraper",
-   "fetched_at": "2026-12-26T17:58:14+01:00"
-  }
- ]
+ "generated_at": "2026-12-29T04:08:48+01:00",
+ "items": []
 }

@@ -1,4 +1,18 @@
 {
- "generated_at": "2027-01-01T03:29:58+01:00",
- "items": []
+ "generated_at": "2027-01-01T11:07:34+01:00",
+ "items": [
+  {
+   "date": "2027-01-01",
+   "start": "00:00",
+   "end": "23:59",
+   "type": "Coupure programmée",
+   "titre": "STEG : des coupures temporaires d’électricité prévues ce samedi dans ces régions",
+   "zones": "",
+   "ids": [],
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2027/01/01/steg-des-coupures-temporaires-delectricite-prevues-ce-samedi-dans-ces-regions/",
+   "via": "scraper",
+   "fetched_at": "2027-01-01T11:07:34+01:00"
+  }
+ ]
 }
